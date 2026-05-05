@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shelf-Care Club</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"><!-- Added a link to Font Awesome for icons-->
+    <link rel="stylesheet" href="https://use.typekit.net/zff5cda.css"><!-- Added a link to my font families on Adobe Fonts-->
+    <link rel="icon" type="image/x-icon" href="Images/favicon_io/favicon.ico"><!-- Added a link to my favicon-->
+    <link rel="apple-touch-icon" type="image/x-icon" href="Images/favicon_io/apple-touch-icon.png"><!-- Added a link to my apple touch icon-->
+    <script src="main.js" defer></script>
+</head>
+
+<body>
+    <!-- Banner -->
+    <div class="banner">
+        <p>Upcoming meeting: <i>They're Going to Love You</i> on Friday 13th March 2026</p>
+    </div>
+
+    <!-- Navigation Bar -->
+    <header class="header--solid">
+        <a href="index.html"> <!-- This turns the logomark into a link, returning users to the index page-->
+            <img src="Images/PrimaryLogo.png" class="logo" alt="Shelf-Care Club logo">
+        </a>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="our-picks.html">Our Picks</a></li>  
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="subscribe.html">Join us</a></li>
+            </ul>
+        </nav>
+     <!-- Hamburger Menu -->
+        <button class="hamburger" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="site-sidebar-nav">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </button>
+    </header>
+
+    <aside class="header--transparent sidebar" id="site-sidebar-nav">
+        <a href="index.html"> <!-- This turns the logomark into a link, returning users to the index page-->
+            <img src="Images/SecondaryLogo.png" class="logo" alt="Shelf-Care Club logo">
+        </a>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="our-picks.html">Our Picks</a></li>  
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="subscribe.html">Join us</a></li>
+            </ul>
+        </nav>
+    </aside>
+
+    <main>
+        <!-- Newsletter Mailing List-->
+        <section class="text-image-right text-image-right--form">
+            <div class="text-image-right-container">
+                <div class="text-image-right-image">
+                </div>
+                <div class="text-image-right-content">
+                    <p class="caption">Join us</p>
+                    <h2>Join a <i>growing</i> community of readers choosing depth over noise</h2>
+                    <p>Subscribe to our monthly newsletter to receive updates on:</p>
+                    <ul>
+                        <li>Exclusive book clubs updates</li>
+                        <li>Early-bird access to upcoming events</li>
+                        <li>Curated reading recommendations</li>
+                    </ul>
+                    <form action="">
+                        <label for="email">Email address</label>
+                        <input type="email" placeholder="Enter your email address" required>
+                        <button class="btn btn--primary" type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+        <section class="book-grid">
+            <di v class="section-title">
+                <p class="caption">The Collection</p>
+                <h2> Our <i>previous</i> picks</h2>
+            </div>
+
+            <div class="book-grid-container">
+                <a href = "https://www.amazon.co.uk/Torn-Four-Womens-Stories-Stayed-ebook/dp/B0FK8JNQY2/ref=sr_1_1?crid=3D1YA8BM9SHJP&dib=eyJ2IjoiMSJ9.7yqZOcQvimucMY_fHRV1rw.32j6LAeucXFPvp-UJRtKanZQaNjPpedLhsLAJkYzRR0&dib_tag=se&keywords=torn+nicole+madigan+book&qid=1774463863&s=books&sprefix=%2Cstripbooks%2C227&sr=1-1">
+                    <div class="book-grid-item">
+                        <img src="Images/torn_book.jpg" alt="Book cover of 'Torn' by Nicole Madignan">
+                        <div class="book-content">
+                            <h3>Torn</h3>
+                            <h4>Nicole Madignan</h4>
+                        </div>
+                    </div>
+                </a>
+
+                <a href = "https://www.amazon.co.uk/Leopard-Skin-Hat-Shortlisted-Booker-International/dp/1837311196/ref=tmm_pap_swatch_0?_encoding=UTF8&dib_tag=se&dib=eyJ2IjoiMSJ9.lN-RSIve-9Hvo5xxgBsheYqLh_dH43yS-WNanEQCn-bGjHj071QN20LucGBJIEps.fY-PN7JWX3rjmS27Bbu-qwUV-jgO31KwZt9-rBgtLT8&qid=1774463903&sr=1-1">
+                    <div class="book-grid-item">
+                        <img src="Images/leopard_book.jpg" alt="Book cover of 'A Leopard-Skin Hat' by Giuseppe di Lampedusa">
+                        <div class="book-content">
+                            <h3>A Leopard-Skin Hat</h3>
+                            <h4>Anne Serre</h4>
+                        </div>
+                    </div>
+                </a>
+
+                <a href = "https://www.amazon.co.uk/Study-Obedience-Shortlisted-Booker-Prize/dp/1803510013/ref=tmm_pap_swatch_0">
+                    <div class="book-grid-item">
+                        <img src="Images/obedience_book.jpg" alt="Book cover of 'Study for Obedience' by Sarah Bernstein">
+                        <div class="book-content">
+                            <h3>Study for Obedience</h3>
+                            <h4>Sarah Bernstein</h4>
+                        </div>
+                    </div>
+                </a>
+                <a href = "https://www.amazon.co.uk/Study-Obedience-Shortlisted-Booker-Prize/dp/1803510013/ref=tmm_pap_swatch_0">
+                    <div class="book-grid-item">
+                        <img src="Images/obedience_book.jpg" alt="Book cover of 'Study for Obedience' by Sarah Bernstein">
+                        <div class="book-content">
+                            <h3>Study for Obedience</h3>
+                            <h4>Sarah Bernstein</h4>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="sec aboutus">
+                <img src="Images/PrimaryLogo.png" class="logo" alt="Shelf-Care Club logo">
+                <p>Supporting you to discover the joy of slower, more intentional reading.</p>
+                <ul class="social-links">
+                    <li><a href="" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i></a></li>
+                    <li><a href="" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook"></i></a></li>
+                    <li><a href="" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-x-twitter"></i></a></li>
+                </ul>
+            </div>
+            <div class="sec quicklinks">
+                <h4>Menu</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About us</a></li>
+                    <li><a href="our-picks.html">Our picks</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                </ul>
+            </div>
+            <div class="sec support">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="">Privacy Policy</a></li>
+                    <li><a href="">Terms of Service</a></li>
+                    <li><a href="">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="sec newsletter">
+                <h4>Join the club</h4>
+                <p>Subscribe to our newsletter for updates and special offers.</p>
+                <input type="email" placeholder="Enter your email address" id="footer-email">
+                <input type="submit" value="Subscribe" id="footer-email-btn">
+            </div>
+        </div>
+        <div class="footer-copyright">
+            <p>&copy; 2024 Shelf-Care Club. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
